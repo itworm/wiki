@@ -21,6 +21,17 @@ objects:
   - 刘思远（公众号「刘思远师者打卡集录」）
   - 《四帐记》
   - 即梦 Seedream（AI 生图）
+methods:
+  - "[[concepts/webpage-activity-pitfalls-in-it-class]]"
+  - "[[concepts/dick-carey-evidence-chain]]"
+  - "[[concepts/evidence-based-teaching-three-stage]]"
+  - "[[concepts/teachers-as-ai-tool-builders]]"
+  - "[[concepts/ai-restraint-blank-space-framework]]"
+  - "[[concepts/ai-classroom-reconstruction-path]]"
+  - "[[concepts/differentiated-homework-design]]"
+  - "[[concepts/three-teacher-classroom-taoxingzhi]]"
+tools:
+  - "即梦"
 ---
 
 # 《四帐记》——一节历史课做成能「走进去」的游戏

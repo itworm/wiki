@@ -15,6 +15,13 @@ status: current
 tags: [case, practice, ai-socratic, debate, source-criticism]
 sources:
   - raw/articles/2026-06-10-sui-yangdi-ai-debate.md
+methods:
+  - "[[concepts/teacher-ai-socratic-method]]"
+  - "[[concepts/ai-two-mode-collaboration]]"
+  - "[[concepts/create-thought-space]]"
+  - "[[concepts/ai-education-misuse-analysis]]"
+tools:
+  - "Coze"
 ---
 
 # 历史课变法庭辩论赛——隋炀帝功过辩论中的AI史料助手

@@ -1,19 +1,33 @@
 # 课堂教学案例（用AI）
 
-小学数学/语文/英语/科学/历史课堂中AI辅助教学实践案例（共 13 个案例）
+> **本目录有两种性质不同的页面：**
+> - **完整案例**（`status: current`）— 有设计意图、AI 角色分析、可迁移点、局限，含 ≥3 条 wikilink，可作论证素材
+> - **本区实践记录**（`status: district-log`）— 黄陂区内教师课例，仅含基本信息 + 摘要；raw 原件（PPT 课件切片，约 5KB/篇）在 `raw/cases/`，**未提取**。作区级底账保留，不计入知识增量
+>
+> 详见 `SCHEMA.md` 的「cases 分级」一节。
 
 ---
 
-- [[fraction-addition-ai|AI赋能异分母分数加减法课堂教学实践]]
-- [[english-words-ai|AI赋能英语单词学习]]
-- [[graph-rotation-ai|AI赋能图形的运动旋转教学新样态]]
-- [[calendar-secret-ai|年历中的秘密AI赋能教学案例]]
-- [[tree-planting-ai|智创互动乐学启思植树问题探究式学习]]
-- [[water-saving-ai|滴水藏数智润心田AI赋能跨学科节水探究]]
-- [[forest-english-ai|穿越屏幕的守护者AI赋能英语项目式学习]]
-- [[paper-green-ai|纸脉传承绿动未来AI赋能项目式个性化教学]]
-- [[boat-building-ai|赋能游戏探究玩转造船奥秘科学AI教学实践]]
+## 完整案例（4 个）
+
 - [[tuiqiao-ai|当古诗"推敲"遇上AI——一堂让孩子告别"非此即彼"的语文思辨课]]
 - [[sui-yangdi-ai-debate|历史课变法庭辩论赛——隋炀帝功过辩论中的AI史料助手]]
-- [[chicken-rabbit-ai|AI作为思维催化剂——"鸡兔同笼"小学数学课例]]
+- [[chicken-rabbit-ai|AI作为思维催化剂——"鸡兔同笼"小学数学课例]]（浙江舟山，区外）
 - [[four-tents-history-game|《四帐记》——一节历史课做成能「走进去」的游戏]]
+
+## 本区实践记录（9 个，学科覆盖底账）
+
+小学数学 / 英语 / 科学 / 跨学科：
+
+- [[fraction-addition-ai|AI赋能异分母分数加减法]] — 盘龙城经济开发区外国语小学 · 陈蒂
+- [[english-words-ai|AI赋能英语单词学习]] — 黄陂区横店临空小学 · 汤文敏
+- [[graph-rotation-ai|AI赋能图形的运动旋转]] — 黄陂区天河街道航天小学 · 石雪婷
+- [[calendar-secret-ai|年历中的秘密]] — 盘龙城经济开发区第三小学 · 万敏
+- [[tree-planting-ai|智创互动乐学启思·植树问题]] — 黄陂区横店街道临空小学 · 余伟
+- [[water-saving-ai|滴水藏数智润心田·节水跨学科探究]] — 黄陂区金潭小学 · 刘阳
+- [[forest-english-ai|穿越屏幕的守护者·英语项目式学习]] — 黄陂区金潭小学 · 郑茹霞
+- [[paper-green-ai|纸脉传承绿动未来·项目式个性化教学]] — 黄陂区内学校（raw 未载）
+- [[boat-building-ai|赋能游戏探究玩转造船奥秘]] — 盘龙城经济开发区第一小学 · 刘佩华
+
+> 这 9 篇的价值不在"知识增量"，在"**本区哪些学校、哪些老师在做什么**"。
+> 补写方法：从 `raw/cases/` 对应课件提取「设计意图 / AI 做了什么 / 可迁移点 / 局限」，补到 ≥3KB + ≥3 wikilink 后改 `status: current`。

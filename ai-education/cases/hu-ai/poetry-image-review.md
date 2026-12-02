@@ -8,7 +8,8 @@ topic: 教师案例
 primary_entry: 教师案例/hu-ai/poetry-image-review
 secondary_entries:
   - 语文
-status: current
+status: district-log
+status_reason: "本区教师实践记录（非知识增量）：仅基本信息+摘要；raw 原件 4929 字节未提取，故不计入完整案例。保留作本区案例底账，补齐后改 status: current。"
 tags: [case, teacher, practice]
 sources:
   - raw/cases/raw_护AI_AI生成古诗文意象图的三重审核与重构策略_课件.txt
@@ -16,7 +17,7 @@ sources:
 # AI生成古诗文意象图的三重审核与重构策略
 
 ## 基本信息
-- **学校**：横店街道临空小学
+- **学校**：黄陂区横店街道临空小学
 - **教师**：罗紫林
 - **学科/领域**：语文
 - **学段**：五年级

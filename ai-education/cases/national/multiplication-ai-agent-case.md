@@ -16,6 +16,11 @@ sources:
   - raw/articles/2026-07-04-multiplication-ai-agent-case.md
 objects:
   - 张安仁团队
+methods:
+  - "[[concepts/teacher-role-teaching-vs-education]]"
+  - "[[concepts/ai-lesson-four-step-transformation]]"
+  - "[[concepts/great-things-classroom-center]]"
+  - "[[concepts/high-level-shift-education]]"
 ---
 # 乘法算理大师——三年级AI智能体课堂实录
 

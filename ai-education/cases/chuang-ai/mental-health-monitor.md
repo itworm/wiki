@@ -8,7 +8,8 @@ topic: 教师案例
 primary_entry: 教师案例/chuang-ai/mental-health-monitor
 secondary_entries:
   - 心理
-status: current
+status: incomplete
+status_reason: "raw 原件损坏（WPS 二进制乱码，非可读文本），无法萃取内容；待重新取得开发与应用报告后再补。保留占位，勿删。"
 tags: [case, teacher, practice]
 sources:
   - raw/cases/raw_创AI_"心灵守护"学生心理健康监测系统_开发与应用报告.txt

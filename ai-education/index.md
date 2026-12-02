@@ -3,7 +3,7 @@
 > 按类型分类的知识目录。每条一行：wikilink + 一句话摘要。
 > 入口参考：[[moc/ai-education|ai-education 检索地图]]
 > 治理规范：`system/wiki-harness.md`
-> 最后更新：2026-11-25 | 概念页 92 个 | 原始文章 103 篇
+> 最后更新：2026-12-02 | 概念页 92 个 | 原始文章 103 篇
 
 ---
 
@@ -127,12 +127,15 @@
 
 ## Cases
 
-| 分类 | 数量 | 说明 |
-|------|------|------|
-| [[cases/yong-ai/index|课堂教学案例（用AI）]] | 13 | 学科课堂中 AI 辅助教学实践 |
-| [[cases/chuang-ai/index|教育管理平台案例（创AI）]] | 9 | 校园管理、智能体、数据分析等平台 |
-| [[cases/hu-ai/index|AI安全应用案例（护AI）]] | 1 | AI 生成内容审核与数据安全 |
-| [[cases/national/index|全国优秀案例]] | 2 | 全国范围征集的优秀 AI 教育案例 |
+> 分级见 `SCHEMA.md`「cases 分级」：**current** = 完整案例（可作论证素材）｜**district-log** = 本区实践记录（仅基本信息+摘要，作区级底账）｜**incomplete** = raw 不可用，占位保留
+
+| 分类 | current | district-log | incomplete | 说明 |
+|------|---------|--------------|------------|------|
+| [[cases/yong-ai/index|课堂教学案例（用AI）]] | 4 | 9 | 0 | 学科课堂中 AI 辅助教学实践 |
+| [[cases/chuang-ai/index|教育管理平台案例（创AI）]] | 2 | 4 | 3 | 校园管理、智能体、数据分析等平台 |
+| [[cases/hu-ai/index|AI安全应用案例（护AI）]] | 0 | 1 | 0 | AI 生成内容审核与数据安全 |
+| [[cases/national/index|全国优秀案例]] | 2 | 0 | 0 | 全国范围征集的优秀 AI 教育案例 |
+| **合计** | **8** | **14** | **3** | 25 个案例页 |
 
 ## Reports
 

@@ -19,6 +19,13 @@ objects:
   - 石春兰（副校长）
   - 中国教育报
   - 学生综合素质评价系统
+methods:
+  - "[[concepts/pbl-competition-evaluation-toolkit]]"
+  - "[[concepts/ai-collaboration-competency-framework]]"
+  - "[[concepts/ai-personalized-learning-profile]]"
+  - "[[concepts/ai-classroom-management-seeing-students]]"
+research_basis:
+  - "[[concepts/oecd-digital-education-2026]]"
 ---
 
 # 数据画像里的成长密码——"数字成长秀"班队会育人案例

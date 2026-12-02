@@ -17,6 +17,13 @@ sources:
 objects:
   - 王燕琳（浙江省舟山市普陀区沈家门第一小学）
   - 中国教育报
+methods:
+  - "[[concepts/ai-era-teacher-as-hub]]"
+  - "[[concepts/ai-collaboration-competency-framework]]"
+  - "[[concepts/question-three-attributes-framework]]"
+  - "[[concepts/great-things-classroom-center]]"
+research_basis:
+  - "[[concepts/ai-elevates-thinking-bloom-zpd]]"
 ---
 
 # AI作为思维催化剂——"鸡兔同笼"小学数学课例

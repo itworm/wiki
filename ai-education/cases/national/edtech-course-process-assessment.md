@@ -17,6 +17,13 @@ sources:
   - raw/articles/2026-08-27-edtech-course-experiential-reform.md
 objects:
   - Kolb
+methods:
+  - "[[concepts/ai-tpack-framework]]"
+  - "[[concepts/ai-general-education-literacy]]"
+research_basis:
+  - "[[concepts/oecd-digital-education-2026]]"
+  - "[[concepts/ai-destroys-zpd-cognitive-analysis]]"
+  - "[[concepts/children-ai-companion-risk]]"
 ---
 # 教育技术课AI爆改——从作品考核到过程考核
 

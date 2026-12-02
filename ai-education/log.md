@@ -1390,3 +1390,33 @@
 - **对黄陂按成本排序**：⭐⭐⭐ 三条全零成本（"相关≠能支撑"+"结果 vs 制度"判别法 / "星星后面还是卷子"作游戏化评审标准 / **采分点延后到学生判断之后**）、⭐⭐ "多勾了哪几句"这个批改维度 + 随机防规律、⭐ AI 出图出片、⚠️ **做成 exe/网页不建议区域推**（一人一单元工作量）
 - ⚠️ 局限 8 条已写明：**零效果数据**（全文是设计说明非效果报告）/**成本完全没提**（24 线索+5全景+18视频+130MB，花多少时间？这是复制真门槛却恰恰没写）/**只能跑 Windows**（苹果/平板/手机全用不了，130MB 校园网分发也是问题）/**历史学科特例**（史料是现成文本可结构化，换数学物理艺术未必成立）/**三个反着来无对照版本**（"学生在数位置"只是观察无测评）/**"游戏"与"学习"关系未讨论**（记住的是史官体验还是南北面官机制？全文未区分）/ **作者身份不明**（学段学校是否一线教师都没写）/**图未转录**（本页依据文字正文，界面手感动图效果未亲验）
 - 更新 index.md + MOC
+
+## [2026-11-30] structure | cases 页新增结构化字段（methods / tools / policy_basis / research_basis）
+- 目的：让「某方法/某工具/某政策被哪些课例用过」可一条命令反查，替代知识图谱（图谱评估未通过，见 hermes-knowledge/concepts/hermes-0-23-5-five-changes.md）
+- 工具：`~/.hermes/scripts/wiki_case_relations.py`（预演/写入/反查，幂等）
+- 结果：扫描 25 个案例页，落字段 41 条，写入 9 个文件；**16 个空壳页（600–900B，无链接）字段为空**——旧有欠账，非本次缺陷
+- 字段规则：只取页面自身证据（已有 wikilink ＋ 字面工具名 ＋ 政策文件名），不语义猜测、不造链接；证据不足留空不写空数组
+- 新增查询说明页：system/case-relations-query.md（含 CLI 与 Dataview 两套写法、覆盖率清单）
+- 检查：wiki_lint 只读副本 → 0 断链 / 0 孤立页（仅 1 个过期政策页待复核，为旧账）
+
+## [2026-12-02] governance | cases 三档分级 + 空壳页重分类（16 页，未删任何文件）
+- **触发**：刘老师问「库中是不是有一批区内老师的案例？价值可能不高，是不是可以移除？」
+- **核查结论**：16 个区内案例页全部 600–1150 字节，实质入链 0（只有各自 index 指向）；**但没有删除**，理由：它们是库里唯一的"本区实践底账"，且 raw 原件全在
+- **决定性发现**：raw 原件 16/21 篇 >3KB（中位 5,127B，每篇约 2,000 字实料）—— 这些页**不是没价值，是当初批量入库时只抄了四行摘要，从未被读过**
+- **另发现提取质量问题**：16 页的「学校」字段全写成「黄陂区」/「教师」全写「黄陂区教师」，是批量提取偷懒；从 raw 正文补回 **11 个真实校名**：
+  - 黄陂区天河航天小学（edu-doc-management-ai）
+  - 黄陂区横店临空小学 · 汤文敏（english-words-ai）
+  - 黄陂区横店街道临空小学（ai-grading-system）/ · 罗紫林（poetry-image-review）/ · 余伟（tree-planting-ai）
+  - 黄陂区天河街道航天小学 · 石雪婷（graph-rotation-ai）
+  - 黄陂区金潭小学 · 刘阳（water-saving-ai）/ · 郑茹霞（forest-english-ai）
+  - 盘龙城经济开发区外国语小学 · 陈蒂（fraction-addition-ai）
+  - 盘龙城经济开发区第一小学 · 刘佩华（boat-building-ai）
+  - 盘龙城经济开发区第三小学 · 万敏（calendar-secret-ai）
+- **三档 status 落地**（`SCHEMA.md` 新增「cases 分级」整节）：
+  - `current` **完整案例 8 个**：four-tents / data-portrait / chicken-rabbit / sui-yangdi / tuiqiao / edtech-course / multiplication-ai-agent / xiaobei-agent
+  - `district-log` **本区实践记录 14 个**（+`status_reason` 写明原始字节数与"不计入完整案例"）
+  - `incomplete` **占位 3 个**：mental-health-monitor（WPS 二进制乱码）、**primary-oa-platform（PDF 二进制乱码，本轮新发现）**、digital-footprint-analysis（raw 仅 42B「[旧版 .doc 格式，需转换后查看]」）
+- **SCHEMA 新增硬约束 5 条**：① 不许新造空壳（素材不足必须打 district-log/incomplete + status_reason，不许默认 current）② status_reason 必填 ③ district-log 升格看三问（可迁移方法？效果证据？≥3 条概念链接？三问全否→永远留 district-log）④ incomplete 不许删 ⑤ index 计数必须分列，不许只报总数
+- **索引改造**：`cases/yong-ai|index`（4+9）、`cases/chuang-ai|index`（2+4+3）、`cases/hu-ai|index`（0+1）、`cases/national|index`（2+0）全部按三档重排，每页附真实校名/教师；`index.md` Cases 表从单一"数量"列改为 current/district-log/incomplete 三列 + 合计
+- **对刘老师立场的确认**：他明确"这些区内案例只适合作为本区案例库使用" —— 因此**不升格 concepts、不删文件**，只做定位与计数修正
+- 未删任何文件；lint 预期 0 断链

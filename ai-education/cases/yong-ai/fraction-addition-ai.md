@@ -8,7 +8,8 @@ topic: 教师案例
 primary_entry: 教师案例/yong-ai/fraction-addition-ai
 secondary_entries:
   - 数学
-status: current
+status: district-log
+status_reason: "本区教师实践记录（非知识增量）：仅基本信息+摘要；raw 原件 5461 字节未提取，故不计入完整案例。保留作本区案例底账，补齐后改 status: current。"
 tags: [case, teacher, practice]
 sources:
   - raw/cases/raw_用AI_AI 赋能异分母分数加减法课堂教学实践_课件.txt
@@ -16,7 +17,7 @@ sources:
 # AI赋能异分母分数加减法课堂教学实践
 
 ## 基本信息
-- **学校**：盘龙城开发区外国语小学
+- **学校**：盘龙城经济开发区外国语小学
 - **教师**：陈蒂
 - **学科/领域**：数学
 - **学段**：五年级

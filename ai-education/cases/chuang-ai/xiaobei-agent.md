@@ -12,6 +12,10 @@ status: current
 tags: [case, teacher, practice]
 sources:
   - raw/cases/raw_创AI_汉口北高中"小北智能体"——AI赋能校园咨询、公众号运营与文化宣传创新实践_开发与应用报告.txt
+methods:
+  - "[[concepts/ai-classroom-management-seeing-students]]"
+tools:
+  - "豆包"
 ---
 # 汉口北高中小北智能体
 

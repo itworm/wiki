@@ -15,6 +15,13 @@ status: current
 tags: [case, practice, ai-socratic, speculative-thinking]
 sources:
   - raw/articles/2026-06-06-tuiqiao-ai-speculative-chinese.md
+methods:
+  - "[[concepts/teacher-ai-socratic-method]]"
+  - "[[concepts/ai-two-mode-collaboration]]"
+  - "[[concepts/create-thought-space]]"
+  - "[[concepts/ai-education-misuse-analysis]]"
+tools:
+  - "豆包"
 ---
 
 # 当古诗"推敲"遇上AI：一堂让孩子告别"非此即彼"的语文思辨课
