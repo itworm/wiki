@@ -2,7 +2,7 @@
 
 > 按类型分类的知识目录。
 > 入口参考：[[moc/hermes-knowledge|Hermes 知识管理检索地图]]
-> 最后更新：2026-10-30 | 总页面数：10
+> 最后更新：2026-11-30 | 总页面数：11
 
 ## MOC 检索地图
 
@@ -22,6 +22,7 @@
 | [[concepts/karpathy-llm-wiki|Karpathy LLM Wiki——知识库的复利增长模型]] | Karpathy 顶层哲学：LLM 是知识工程师，知识是一次性编译永久复用的资产 |
 | [[concepts/kb-productization-methodology|知识库产品化方法论]] | Sean 系列第三篇：从自用到开源，框架与内容分离 |
 | [[concepts/kb-engineering-practice|知识库工程化实践]] | Sean 系列第二篇：目录即状态、脚本三连、三层防线 |
+| [[concepts/hermes-0-23-5-five-changes|Hermes 0.23.5 后的五项变化]] | 含 Typed Graph 机制核对与「现在不上图谱」的三条数据理由 |
 
 ## Raw Articles
 
@@ -39,3 +40,4 @@
 | [[raw/articles/2026-05-31-yunbiji-teacher-pkm|云笔记赋能教师个人知识管理]] | 微信公众号 / AI4KIDs（**仅萃取 SECI 模型，未整体入库**） |
 | [[raw/articles/kb-engineering-practice|3个脚本、4个Skill、3层防线：AI知识库的工程化实践]] | （待补来源） |
 | [[raw/articles/2026-10-26-fragments-kb-construction|人机共生的知识库构建之路（碎片摘录集）]] | 刘老师（本人整理） |
+| [[raw/articles/2026-11-30-hermes-0-23-5-five-changes\|Hermes 0.23.5 刚发布，又有5个新变化]] | 今日头条 / 老年人学AI |

@@ -64,3 +64,11 @@
   - [[concepts/myknowledge-methodology]] 加 **反面:收藏模式的四种失败** — ①**认知流畅性错觉**("点下收藏那一瞬间,大脑给你快感,好像知识已经是你的了")+**"只拿了个压缩包,根本没解压"** ②**数字骨灰** ③**知道在哪而非知道是什么** ④**"互联网抹平的是信息差,不是知识差,更不是能力差"**(三层差分表)
     - 同页加 **对策:让"待读"有压力**(书签栏挂高高的→每天必看→产生压力;⭐**不是靠自律,是靠环境设计**)
   - [[concepts/skill-engineering-methodology]] 加 **⭐⭐真正的提效=把经验沉淀为Skill**:"真正的提效,不是写更多Prompt,而是把经验沉淀为Skill"/"AI时代的核心竞争力,是把重复劳动变成**数字资产**的能力";六维对照表;**关键差别在"是否可积累"——效率提升是一次性的,资产是可以反复生息的**;判断标准=**这件事我是不是第二次做了?**
+
+## [2026-11-30] create | 入库《Hermes 0.23.5 后的五项变化》
+- 来源：今日头条 / 老年人学AI（2026-11-28 发布 0.23.5，文中变化截至 11-29 凌晨），原文全文存入 raw/articles/2026-11-30-hermes-0-23-5-five-changes.md（13080B，真实 sha256）
+- 分级：B 级——只收结论层（五项变化各一句 + 影响谁），不抄全文；增量在**第三节的判断**
+- 核对：上游 `optional-skills/research/llm-wiki/SKILL.md` 含 `§4. Typed Graph (opt-in)` + `references/typed-graph.md`（relations 字段带 rel/to/source/evidence/since，证据硬门槛，合并需批准）；**本机同名 skill 标 version 2.2.0 但内容不含该章节**
+- 判断：本库（ai-education）**现在不上图谱**——entities 仅 1、comparisons 0、tags 粗到无法做 From/To 校验、高频需求是 1–3 页内综合成文而非多跳
+- 前置作业改为：补实体页 1→15+ / 补对比页 / 给 cases 加结构化字段（同日已在 ai-education 执行）
+- 关联：[[concepts/karpathy-llm-wiki]] [[concepts/skill-engineering-methodology]] [[concepts/kb-engineering-practice]]
