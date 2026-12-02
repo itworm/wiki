@@ -3,7 +3,7 @@
 > 按类型分类的知识目录。每条一行：wikilink + 一句话摘要。
 > 入口参考：[[moc/ai-education|ai-education 检索地图]]
 > 治理规范：`system/wiki-harness.md`
-> 最后更新：2026-12-02 | 概念页 92 个 | 原始文章 103 篇
+> 最后更新：2026-12-02 | 概念页 92 个 | 原始文章 104 篇
 
 ---
 
@@ -246,3 +246,4 @@
 - [[raw/articles/2026-11-22-sgh-three-teacher-classroom|2026年「生活·实践」教育长三角地区工作研讨会在奉贤举办]]
 - [[raw/articles/2026-11-24-matao-four-lesson-prep-ai-classroom|从四次备课说起：AI重构课堂的实践路径]]
 - [[raw/articles/2026-11-04-four-tents-history-game|我把一节历史课，做成了一个能「走进去」的游戏]]
+- [[raw/articles/2026-11-29-wenshi-ban-juan-ai-history-lesson-flop|一次市级赛课，用AI的选手几乎全军覆没]] — 来自 mp.weixin.qq.com
