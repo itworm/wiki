@@ -13,15 +13,15 @@
 
 ## Concepts
 
-### policy — 政策、标准、考试安全（2 个）
+### policy — 政策、标准、考试安全（3 个）
 
-- [[concepts/ai-education-action-plan|"人工智能+教育"行动计划（教科信〔2026〕1号）]] — 五部门联合印发，2026年AI教育顶层设计文件（教科信〔2026〕1号）（scope: policy）
+- [[concepts/ai-education-action-plan|"人工智能+教育"行动计划（教科信〔2026〕1号）]] — 五部门联合印发，2026年4月顶层设计；已补政策线后续两段（11-30 素养框架 / 12-02 中办国办意见）（scope: policy）
 - [[concepts/shanghai-ai-literacy-framework|上海市中小学人工智能素养评价框架]] — 四维度+三水平递进，上海从有课可上走到有尺可量（scope: policy）
 - [[concepts/national-ai-literacy-framework-2026|中小学生人工智能素养框架（2026年版）——国家第一把 AI 素养尺子]] — 4维度12项指标全表（docx逐格录入）+ 三学段分层要求 + 「稳慎推进」政策口径（scope: policy）
 
 ### research — 研究、理论、趋势（32 个）
 
-- [[concepts/2026-education-trends|2026年六大教育趋势]] — 2026年全球教育趋势有哪些？福布斯怎么看？（scope: research）
+- [[concepts/2026-education-trends|2026年六大教育趋势]] — 福布斯六大预测 + 半年后对账单（两条坐实、两条部分、两条未到验证时点；福布斯没预测到「节奏」这一维）（scope: research）
 - [[concepts/ai-plus-hi-collaboration-model|AI+HI人机协同递进模型]] — 江丰光提出四阶段递进：事务工具→情境应用→实践分析→协同重构（scope: research）
 - [[concepts/ai-tpack-framework|AI-TPACK框架——从用好技术到让学习被看见]] — TPACK升级：决断知识DK为轴心，AIPCK证据链为核心（scope: research）
 - [[concepts/ai-native-vs-ai-powered|AI-native教育产品——从AI工具到教学决策参与者的范式转变]] — AI-powered vs AI-native分析框架，AI参与教学决策的四步引擎模型（scope: research）
@@ -30,7 +30,7 @@
 - [[concepts/ai-learning-methodology|AI学习路径与方法——从实践中学习的模式]] — 从实践中学习AI的模式，对教师AI素养培训有直接启发（scope: research）
 - [[concepts/ai-elevates-thinking-bloom-zpd|AI提升思考维度——Bloom+ZPD视角]] — AI不是削弱思考，而是降低低阶认知负担让人类聚焦高阶思维（scope: research）
 - [[concepts/ai-edu-product-strategy|AI教育产品路线：关系增强 vs 效率替代]] — 谷歌ISTE2026启示：AI是关系增强器而非效率替代品，围绕师生关系做增强（scope: research）
-- [[concepts/ai-education-current-state|AI教育当前阶段分析——从浅层辅助到未来教师主导模式]] — 教育AI化处于浅层辅助阶段，教师核心价值不可替代（scope: research）
+- [[concepts/ai-education-current-state|AI教育当前阶段分析——从浅层辅助到未来教师主导模式]] — 教育AI化处于浅层辅助阶段；已用 11-30 框架校准：**只做减负增效，12 项指标里只碰到 1 项**（scope: research）
 - [[concepts/ai-edu-three-routes|AI教育的三条路径——大厂效率、教培名师与"认知断点"路线]] — AI教育有哪些路线/路径？什么是AI教育的第三条路？（scope: research）
 - [[concepts/ai-education-four-risks|AI教育的四大风险——认知伙伴时代的挑战与应对]] — 认知外包/信息真实性/算法偏见/情感依赖，AI越强越要人做主（scope: research）
 - [[concepts/ai-cannot-solve-motivation|AI无法解决学习动机问题——可汗学院的反思与教育的社会本质]] — 可汗学院Khanmigo访问量激增但使用率停滞，暴露AI教育核心盲区：AI无法激发学习动机，学习本质上是社交和关系活动（scope: research）
@@ -41,7 +41,7 @@
 - [[concepts/ai-empower-new-paradigm|AI赋能新范式而非旧范式]] — AI应该为什么样的教学服务（scope: research）
 - [[concepts/oecd-digital-education-2026|OECD数字教育展望2026——AI学习增益的权威证据]] — 国际权威证据：练习+48%考试-17%，完成任务≠学习发生（scope: research）
 - [[concepts/teacher-ai-report-2026|中国教师AI应用报告解读——《财经》深度报道]] — 8.6万教师全球最大调研：通用热专业冷、四大不可替代领域、四维三阶模型（scope: research）
-- [[concepts/china-education-macro-trends|中国教育宏观趋势：生源结构转型与教育分层]] — 2026年高考锐减45万背后的三重结构性变化：普职分流主动化、复读模式终结、公平迭代为素养差距（scope: research）
+- [[concepts/china-education-macro-trends|中国教育宏观趋势：生源结构转型与教育分层]] — 高考锐减45万的三重结构性变化；已补政策校准：政策口径是从「分流」改「**普职融通**」，且「增加普高招生计划」与原判断有张力（scope: research）
 - [[concepts/cognitive-world-model-edu-ai|从工具效率到认知理解——教育AI的深水区转型与认知世界模型]] — CWM建模学生认知状态，LAM闭环推导思维盲区（scope: research）
 - [[concepts/children-ai-companion-risk|儿童AI陪伴风险——被动占据vs主动替代]] — AI介入情感发育而非仅占时间，HOPE框架+DETECT清单（scope: research）
 - [[concepts/post-literacy-age-ai-impact|后识字时代——阅读衰退与AI认知影响]] — 注意力从150秒到47秒，AI摘要替代不了一手阅读，认知挣扎是学习必要条件（scope: research）
