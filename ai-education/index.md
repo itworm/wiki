@@ -3,7 +3,7 @@
 > 按类型分类的知识目录。每条一行：wikilink + 一句话摘要。
 > 入口参考：[[moc/ai-education|ai-education 检索地图]]
 > 治理规范：`system/wiki-harness.md`
-> 最后更新：2026-12-03 | 概念页 93 个 | 原始文章 107 篇
+> 最后更新：2026-12-03 | 概念页 94 个 | 原始文章 107 篇
 
 ---
 
@@ -111,6 +111,7 @@
 - [[concepts/differentiated-homework-design|分层不分人——定锚·搭梯·开菜单·留活口]] — 分层作业为什么会伤人？怎么做到分任务不分人？（scope: practice）
 - [[concepts/three-teacher-classroom-taoxingzhi|三师课堂——用陶行知的话语讲「师·生·机」分工]] — 三师课堂是什么？教师、小先生、AI智能师各干什么？（scope: practice）
 - [[concepts/ai-classroom-reconstruction-path|AI重构课堂的实践路径——四次备课·一个公式·三级进阶]] — AI进课堂最容易走偏的三种做法是什么？教学设计六环节怎么用AI重做？（scope: practice）
+- [[concepts/content-verification-evaluation-guide|内容甄别与评估——把国家指标 7 变成可观测行为与区级评价参考]] — 指标7拆成四个可观测动作（定位/核对/修正/说明依据）+ 七学科查验点 + 三个任务模板 + 三级量规 + 四种假甄别的揭穿方法（scope: practice）
 
 ### product — 产品、公司、平台（2 个）
 

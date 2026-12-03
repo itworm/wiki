@@ -209,4 +209,5 @@ objects:
 - [[cases/chuang-ai/data-portrait-growth|数据画像里的成长密码]] — 同版面文章，展示"数据用来测量学生"与"让学生看见自己"的分野
 - [[cases/yong-ai/chicken-rabbit-ai|AI作为思维催化剂的鸡兔同笼课]] — 同版面文章，是"用中设冲突"与分层提问的课堂实证
 - [[concepts/ai-edu-three-routes|AI教育的三条路径]] — 本文属"赋能而非替代"路线的学生能力侧
+- ⭐⭐ [[concepts/content-verification-evaluation-guide|内容甄别与评估——把国家指标 7 变成可观测行为]] — ⭐⭐ **方法层配评价层**：本页「辩证提问」给的四维（**查来源/核事实/辨逻辑/看立场**）是"教会学生怎么查"，那页给的是"**怎么看出他真的会查**"（四个可观测动作 + 三级量规 + 四种假甄别的揭穿方法）。**两页必须配对用——只有方法没有评价，培训完就散了**
 - [[moc/ai-education|AI 教育检索地图]]
