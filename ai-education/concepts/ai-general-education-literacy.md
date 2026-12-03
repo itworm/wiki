@@ -77,6 +77,7 @@ objects:
 
 - [[concepts/ai-education-action-plan|"人工智能+教育"行动计划]] — 本概念对应的政策文件，五部门联合印发
 - [[concepts/teacher-ai-application-guidelines|教师生成式AI应用指引]] — 教师的AI应用规范，师生两端的素养框架互补
+- ⭐ [[concepts/national-ai-literacy-framework-2026|《中小学生人工智能素养框架（2026年版）》]] — ⭐⭐ **本页三个概念的"政策升级版"**：黄秉刚「过程留痕意识」= 国家框架的「留痕」；「能外包的是劳动，不能外包的是判断」= 框架核心理念「**人机协同中的人类主导**」；「分层意识」= 框架指标 5「问题界定与拆解能力」里的"明确人机分工边界"。**一个来自深圳研究院，一个来自中办国办——说的同一件事，后者现在有政策效力了**
 - [[concepts/ai-era-gaokao-reform|AI时代的考试改革]] — 评价体系变革与三层意识的过程留痕形成呼应
 - [[concepts/ai-education-current-state|AI教育当前阶段分析]] — 与三层意识框架中的"教育不能变成黑盒"形成佐证
 - [[concepts/create-thought-space|教师创造思想空间]] — 学生从"被动接收"到"主动定义"的教学理念一致

@@ -101,6 +101,7 @@ objects:
 
 ## 相关链接
 
+- ⭐ **政策线的下一段**：[[concepts/national-ai-literacy-framework-2026|《中小学生人工智能素养框架（2026年版）》——国家第一把 AI 素养尺子]] — 本页（2026-04）解决"到 2030 年建成什么格局"，那页（2026-11-30）解决"**培养到什么程度算达标**"，并含 2026-12-02 中办国办《意见》的「稳慎」口径。**格局 → 尺子，同一条线的两段**
 - [[moc/ai-education|AI 教育检索地图]]
 - [[raw/articles/2026-04-10-ai-education-action-plan|原文全文（行动计划）]]
 - [[raw/articles/2026-04-01-education-digitalization-deployment|原文全文（部署会）]]

@@ -3,7 +3,7 @@
 > 按类型分类的知识目录。每条一行：wikilink + 一句话摘要。
 > 入口参考：[[moc/ai-education|ai-education 检索地图]]
 > 治理规范：`system/wiki-harness.md`
-> 最后更新：2026-12-02 | 概念页 92 个 | 原始文章 104 篇
+> 最后更新：2026-12-03 | 概念页 93 个 | 原始文章 107 篇
 
 ---
 
@@ -17,6 +17,7 @@
 
 - [[concepts/ai-education-action-plan|"人工智能+教育"行动计划（教科信〔2026〕1号）]] — 五部门联合印发，2026年AI教育顶层设计文件（教科信〔2026〕1号）（scope: policy）
 - [[concepts/shanghai-ai-literacy-framework|上海市中小学人工智能素养评价框架]] — 四维度+三水平递进，上海从有课可上走到有尺可量（scope: policy）
+- [[concepts/national-ai-literacy-framework-2026|中小学生人工智能素养框架（2026年版）——国家第一把 AI 素养尺子]] — 4维度12项指标全表（docx逐格录入）+ 三学段分层要求 + 「稳慎推进」政策口径（scope: policy）
 
 ### research — 研究、理论、趋势（32 个）
 
@@ -247,3 +248,6 @@
 - [[raw/articles/2026-11-24-matao-four-lesson-prep-ai-classroom|从四次备课说起：AI重构课堂的实践路径]]
 - [[raw/articles/2026-11-04-four-tents-history-game|我把一节历史课，做成了一个能「走进去」的游戏]]
 - [[raw/articles/2026-11-29-wenshi-ban-juan-ai-history-lesson-flop|一次市级赛课，用AI的选手几乎全军覆没]] — 来自 mp.weixin.qq.com
+- [[raw/articles/2026-12-03-fu-laoshi-three-days-two-documents|三天两份文件，AI 教育要稳慎推进]] — 来自 符老师的AI教学论（二手解读）
+- [[raw/articles/2026-12-02-zybg-basic-education-quality-opinion|中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见]] — 来自 新华网受权发布
+- [[raw/articles/2026-11-30-moe-ai-literacy-framework-2026|中小学生人工智能素养框架（2026年版）]] — 来自 moe.gov.cn

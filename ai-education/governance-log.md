@@ -3008,3 +3008,40 @@
   - [[concepts/ai-education-current-state|ai-education-current-state]] — 时效型知识，最后更新 2026-06-03（超过180天）
   - [[concepts/ai-education-action-plan|ai-education-action-plan]] — 时效型知识，最后更新 2026-06-05（超过180天）
   - [[concepts/2026-education-trends|2026-education-trends]] — 时效型知识，最后更新 2026-06-04（超过180天）
+
+## [2026-12-03] lint | 健康检查
+- 共扫描 239 个页面
+- ⚠️ 孤立页: 4 个
+  - [[raw/articles/2026-12-02-zybg-basic-education-quality-opinion|2026-12-02-zybg-basic-education-quality-opinion]] — 没有被任何页面引用
+  - [[raw/articles/2026-11-30-moe-ai-literacy-framework-2026|2026-11-30-moe-ai-literacy-framework-2026]] — 没有被任何页面引用
+  - [[raw/articles/2026-12-03-fu-laoshi-three-days-two-documents|2026-12-03-fu-laoshi-three-days-two-documents]] — 没有被任何页面引用
+  - [[concepts/national-ai-literacy-framework-2026|national-ai-literacy-framework-2026]] — 没有被任何页面引用
+- ⏰ 时效内容待复核: 4 个
+  - [[concepts/china-education-macro-trends|china-education-macro-trends]] — 时效型知识，最后更新 2026-06-05（超过180天）
+  - [[concepts/ai-education-current-state|ai-education-current-state]] — 时效型知识，最后更新 2026-06-03（超过180天）
+  - [[concepts/ai-education-action-plan|ai-education-action-plan]] — 时效型知识，最后更新 2026-06-05（超过180天）
+  - [[concepts/2026-education-trends|2026-education-trends]] — 时效型知识，最后更新 2026-06-04（超过180天）
+
+## [2026-12-03] lint | 健康检查
+- 共扫描 239 个页面
+- ⏰ 时效内容待复核: 4 个
+  - [[concepts/china-education-macro-trends|china-education-macro-trends]] — 时效型知识，最后更新 2026-06-05（超过180天）
+  - [[concepts/ai-education-current-state|ai-education-current-state]] — 时效型知识，最后更新 2026-06-03（超过180天）
+  - [[concepts/ai-education-action-plan|ai-education-action-plan]] — 时效型知识，最后更新 2026-06-05（超过180天）
+  - [[concepts/2026-education-trends|2026-education-trends]] — 时效型知识，最后更新 2026-06-04（超过180天）
+
+## [2026-12-03] lint | 健康检查
+- 共扫描 239 个页面
+- ⏰ 时效内容待复核: 4 个
+  - [[concepts/china-education-macro-trends|china-education-macro-trends]] — 时效型知识，最后更新 2026-06-05（超过180天）
+  - [[concepts/ai-education-current-state|ai-education-current-state]] — 时效型知识，最后更新 2026-06-03（超过180天）
+  - [[concepts/ai-education-action-plan|ai-education-action-plan]] — 时效型知识，最后更新 2026-06-05（超过180天）
+  - [[concepts/2026-education-trends|2026-education-trends]] — 时效型知识，最后更新 2026-06-04（超过180天）
+
+## [2026-12-03] lint | 健康检查
+- 共扫描 239 个页面
+- ⏰ 时效内容待复核: 4 个
+  - [[concepts/china-education-macro-trends|china-education-macro-trends]] — 时效型知识，最后更新 2026-06-05（超过180天）
+  - [[concepts/ai-education-current-state|ai-education-current-state]] — 时效型知识，最后更新 2026-06-03（超过180天）
+  - [[concepts/ai-education-action-plan|ai-education-action-plan]] — 时效型知识，最后更新 2026-06-05（超过180天）
+  - [[concepts/2026-education-trends|2026-education-trends]] — 时效型知识，最后更新 2026-06-04（超过180天）
