@@ -86,5 +86,6 @@ AI知道自己看不到什么：学生此刻的具体困惑、课堂的完整情
 - [[concepts/create-thought-space|教师创造思想空间]] — 让学生成为思考的主体，与思维伙伴型AI同根同源
 - [[concepts/ai-lesson-prep-methodology|AI备课方法论]] — 属于内容生产型协同的典型代表
 - [[concepts/333-evaluation-framework|"333"教研评课框架]] — 可融合本文的诊断思维用于评课实践
+- ⭐ [[concepts/sxs-353-ai-empowerment-paradigm|353 教育 AI 赋能通用范式（山西省教科院）]] — ⚠️ **真实重叠，别当新概念**：353「启思型（AI as a Thinking Partner）」≈ 本页「思维伙伴型」。**353 的增量只是省级命名 + 英文锚点**，不是新提法；反过来，本页给了"思维伙伴"的三条操作原则（诊断先于建议/诚实宣告边界/从现象到结构的追问），**353 没给**。两页互补
 - [[concepts/ai-education-current-state|AI教育当前阶段分析]] — 批判性视角下的AI教育现状
 - [[moc/ai-education|AI教育检索地图]]

@@ -3,7 +3,7 @@
 > 按类型分类的知识目录。每条一行：wikilink + 一句话摘要。
 > 入口参考：[[moc/ai-education|ai-education 检索地图]]
 > 治理规范：`system/wiki-harness.md`
-> 最后更新：2026-12-03 | 概念页 94 个 | 原始文章 107 篇
+> 最后更新：2026-12-04 | 概念页 95 个 | 原始文章 109 篇
 
 ---
 
@@ -19,7 +19,7 @@
 - [[concepts/shanghai-ai-literacy-framework|上海市中小学人工智能素养评价框架]] — 四维度+三水平递进，上海从有课可上走到有尺可量（scope: policy）
 - [[concepts/national-ai-literacy-framework-2026|中小学生人工智能素养框架（2026年版）——国家第一把 AI 素养尺子]] — 4维度12项指标全表（docx逐格录入）+ 三学段分层要求 + 「稳慎推进」政策口径（scope: policy）
 
-### research — 研究、理论、趋势（32 个）
+### research — 研究、理论、趋势（33 个）
 
 - [[concepts/2026-education-trends|2026年六大教育趋势]] — 福布斯六大预测 + 半年后对账单（两条坐实、两条部分、两条未到验证时点；福布斯没预测到「节奏」这一维）（scope: research）
 - [[concepts/ai-plus-hi-collaboration-model|AI+HI人机协同递进模型]] — 江丰光提出四阶段递进：事务工具→情境应用→实践分析→协同重构（scope: research）
@@ -55,7 +55,7 @@
 - [[concepts/high-level-shift-education|高位转移——AI教育问题升维框架]] — AI消除低层瓶颈后，问题被抬升到质量/人性/哲学高度（scope: research）
 - [[concepts/intelligent-education-forum-2026|第八届智能教育论坛——AI进课堂的变化与隐忧]] — AI进课堂带来哪些变化？学界有哪些隐忧？（scope: research）
 
-### practice — 课堂实践、教学案例（37 个）
+### practice — 课堂实践、教学案例（56 个）
 
 - [[concepts/333-evaluation-framework|"333" 教研评课框架]] — 3个优点+3个缺点+3条建议的结构化评课方法，先说好再说不好，每条建议可操作（scope: practice）
 - [[concepts/human-ai-collaboration-five-steps|"人机协同五步法"——厦门思明区AI通识教育的区域框架]] — 人机协同五步法是什么？学生怎么和AI协作完成任务？（scope: practice）
@@ -112,8 +112,9 @@
 - [[concepts/three-teacher-classroom-taoxingzhi|三师课堂——用陶行知的话语讲「师·生·机」分工]] — 三师课堂是什么？教师、小先生、AI智能师各干什么？（scope: practice）
 - [[concepts/ai-classroom-reconstruction-path|AI重构课堂的实践路径——四次备课·一个公式·三级进阶]] — AI进课堂最容易走偏的三种做法是什么？教学设计六环节怎么用AI重做？（scope: practice）
 - [[concepts/content-verification-evaluation-guide|内容甄别与评估——把国家指标 7 变成可观测行为与区级评价参考]] — 指标7拆成四个可观测动作（定位/核对/修正/说明依据）+ 七学科查验点 + 三个任务模板 + 三级量规 + 四种假甄别的揭穿方法（scope: practice）
+- [[concepts/sxs-353-ai-empowerment-paradigm|353 教育 AI 赋能通用范式——省级教研机构的通用框架长什么样]] — 省级教研机构的通用框架：3 模式（协同/辅助/启思）+ 5 维度 + 3 原则；含必要性问句的三条时间线（scope: practice）
 
-### product — 产品、公司、平台（2 个）
+### product — 产品、公司、平台（3 个）
 
 - [[concepts/tianli-brain-nature-case|天立学科大脑（Tianli Brain）——覆盖107校的AI个性化学习系统]] — 首个登上《自然指数—中国》的中国AI+教育案例，107所学校部署的认知建模AI学伴系统（scope: product）
 - [[concepts/ai-edu-warring-states-landscape|教育AI战国格局——五家企业的战略路线对比]] — 猿力/松鼠AI/豆神/粉笔/作业帮五家AI教育公司路线对比（scope: product）
@@ -252,3 +253,5 @@
 - [[raw/articles/2026-12-03-fu-laoshi-three-days-two-documents|三天两份文件，AI 教育要稳慎推进]] — 来自 符老师的AI教学论（二手解读）
 - [[raw/articles/2026-12-02-zybg-basic-education-quality-opinion|中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见]] — 来自 新华网受权发布
 - [[raw/articles/2026-11-30-moe-ai-literacy-framework-2026|中小学生人工智能素养框架（2026年版）]] — 来自 moe.gov.cn
+- [[raw/articles/2026-07-28-sxs-demo-lessons-reflection|AI赋能课堂示范课的实践省思（三晋教研大讲堂·高中学段）]] — 来自 山西省教科院
+- [[raw/articles/2026-07-28-sxs-353-ai-paradigm|353 教育 AI 赋能通用范式（PDF 全文）]] — 来自 山西省教科院
