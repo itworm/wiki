@@ -2,7 +2,7 @@
 
 > 按类型分类的知识目录。
 > 入口参考：[[moc/hermes-knowledge|Hermes 知识管理检索地图]]
-> 最后更新：2026-11-30 | 总页面数：11
+> 最后更新：2026-12-04 | 总页面数：11
 
 ## MOC 检索地图
 
@@ -41,3 +41,4 @@
 | [[raw/articles/kb-engineering-practice|3个脚本、4个Skill、3层防线：AI知识库的工程化实践]] | （待补来源） |
 | [[raw/articles/2026-10-26-fragments-kb-construction|人机共生的知识库构建之路（碎片摘录集）]] | 刘老师（本人整理） |
 | [[raw/articles/2026-11-30-hermes-0-23-5-five-changes\|Hermes 0.23.5 刚发布，又有5个新变化]] | 今日头条 / 老年人学AI |
+| [[raw/articles/2026-12-01-jyb-ai-era-knowledge-management\|人工智能时代的知识管理]]（徐光涛，827字） | 中国教育报 2026-12-01 第04版 / **仅取「学习主权」+「拿到≠消化」两处增量**，另一条主张作为反方保留 |

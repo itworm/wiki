@@ -91,6 +91,6 @@ Inbox（暂存）→ Processed（加工）→ Review（沉淀）
 ## 与本知识库其他文章的关系
 
 
-- [[myknowledge-methodology|知识治理方法论]] — 同为知识管理方法论，互为补充
+- [[myknowledge-methodology|知识治理方法论]] — 同为知识管理方法论，互为补充。⭐ 那页 2026-12 起含「徐光涛·智能时代的三层转向」，其中 ⚠️ 提出 **"独立封闭的个人知识库正在失效"** 并**反对**这一判断——**恰好是对本页"建自己的认知资产库"这条路的质疑，两页对照读**
 - [[hermes-kb-guide|Hermes 知识库搭建指南]] — 实操层面的另一个实现方案
 - [[hermes-autocli-workflow|Hermes+AutoCLI 知识系统方案]] — 自动化的原始灵感来源
