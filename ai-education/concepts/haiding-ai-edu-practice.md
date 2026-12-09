@@ -138,4 +138,5 @@ objects:
 - [[concepts/regional-ai-edu-path|区域AI+教育推进的实践路径与困难]] — 新华视点调研的**卡点**视角；本页是**突破卡点的成功范式**
 - [[concepts/human-ai-collaboration-five-steps|人机协同五步法]] — 厦门思明区的区域框架；与本页并列看，可见"课程内容侧"与"组织保障侧"两条区域路径
 - [[concepts/ai-collaboration-competency-framework|学生人机协同能力培养框架]] — 教师端"会提问"能力的系统化
+- ⭐⭐ [[concepts/nanjing-future-teacher-pilot|南京"未来教师公益计划"试点区]] — ⭐⭐ **同一岗位、不同规模的对标样本**：那页靠"高校密度 + 企业密度 + 三方合资"，**复制性低**；南京靠"**43 个工作坊 + 42% 普通校骨干 + 73% 跨校协作**"的人员结构配比，**复制性高**。海淀解决"系统建成没人运营"，南京解决"工具造出来只在少数人手里"。两页合看，构成区域推进的**资源型 vs 组织型**两条路径
 - [[moc/ai-education|AI 教育检索地图]]

@@ -3,7 +3,7 @@
 > 按类型分类的知识目录。每条一行：wikilink + 一句话摘要。
 > 入口参考：[[moc/ai-education|ai-education 检索地图]]
 > 治理规范：`system/wiki-harness.md`
-> 最后更新：2026-12-04 | 概念页 95 个 | 原始文章 109 篇
+> 最后更新：2026-12-09 | 概念页 96 个 | 原始文章 110 篇
 
 ---
 
@@ -55,7 +55,7 @@
 - [[concepts/high-level-shift-education|高位转移——AI教育问题升维框架]] — AI消除低层瓶颈后，问题被抬升到质量/人性/哲学高度（scope: research）
 - [[concepts/intelligent-education-forum-2026|第八届智能教育论坛——AI进课堂的变化与隐忧]] — AI进课堂带来哪些变化？学界有哪些隐忧？（scope: research）
 
-### practice — 课堂实践、教学案例（56 个）
+### practice — 课堂实践、教学案例（57 个）
 
 - [[concepts/333-evaluation-framework|"333" 教研评课框架]] — 3个优点+3个缺点+3条建议的结构化评课方法，先说好再说不好，每条建议可操作（scope: practice）
 - [[concepts/human-ai-collaboration-five-steps|"人机协同五步法"——厦门思明区AI通识教育的区域框架]] — 人机协同五步法是什么？学生怎么和AI协作完成任务？（scope: practice）
@@ -93,6 +93,7 @@
 - [[concepts/ai-general-education-literacy|智能体协作的三层意识与AI通识教育普及]] — 黄秉刚提出学生与AI协作的三层意识框架（成本/分层/留痕），从"工匠"到"指挥家"的能力范式转变（scope: practice）
 - [[concepts/rule-based-ai-education|有规则的AI教育——禁止进课堂不是出路，分层管理才是]] — 三层学习环境框架，披露制度+过程评价（scope: practice）
 - [[concepts/haiding-ai-edu-practice|海淀AI教育样本——区级统筹的"政产学研用"组织范式]] — 海淀"人工智能+教育"是怎么组织的？区级统筹该怎么做？（scope: practice）
+- [[concepts/nanjing-future-teacher-pilot|南京"未来教师公益计划"试点区——工作坊制怎么把智能体做进课堂]] — 一个区怎么把上百名普通教师组织起来做课堂智能体？43个工作坊、42%普通校骨干、73%跨校协作怎么跑起来？赵华对"AI让课堂更自主"的三点反驳（scope: practice）
 - [[concepts/teacher-ai-socratic-method|苏格拉底式AI交互法：让AI问你问题]] — 让AI问你问题而非你问AI要答案，三种实操场景（scope: practice）
 - [[concepts/parents-guide-ai-homework-boundary|家长如何划定孩子使用AI的边界——"四问AI+教育"①]] — 孩子写作业用AI代劳怎么办？家长该怎么划定边界？（scope: practice）
 - [[concepts/ai-knowledge-visualization-pit-digging|挖坑式"课堂与AI知识可视化——从踩坑中读懂"教学评一致性]] — 老师为什么故意"挖坑"？AI辅助画知识图谱为什么会翻车？（scope: practice）
@@ -149,6 +150,7 @@
 - [[raw/articles/2026-parallelism-learning-theory|Sonny Magana 的并行学习理论，一种全新的人工智能时代的学习理论]] — 来自 教育技术学自留地
 - [[raw/articles/2026-ai-era-learning-theory|在人工智能时代，我们是否需要提出一种新的学习理论？]] — 来自 教育技术学自留地
 - [[raw/articles/2026-09-29-haiding-ai-edu-practice|北京海淀区：从"海淀样本"看AI如何助力基础教育进化]] — 来自 北京日报（中国教育信息化网转载）
+- [[raw/articles/2026-12-09-nanjing-future-teacher-pilot|江苏南京：如何从"用起来"到"用得好"？未来教师有答案！]] — 来自 中国教育信息化网（转自 南京教育一网统管）
 - [[raw/articles/2026-09-29-ai-native-school-time-redistribution|我"反"AI，但我想做中国第一所AI原生学校]] — 来自 芥末堆（原创）
 - [[raw/articles/2026-09-24-liuxin-five-activity-chain|旧课堂已死催促AI支撑下的新课堂创生｜这样大学课堂谁能不爱？！]] — 来自 刘欣教学设计
 - [[raw/articles/2026-09-22-pbl-tech-integration-evaluation|2026-09-22-pbl-tech-integration-evaluation]] — 来自 本地资料（刘老师在 DeepSeek 辅助下整理）
