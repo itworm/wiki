@@ -122,4 +122,5 @@ objects:
 - [[concepts/ai-lesson-five-activity-chain|"先做后讲"五活动链]] — 课堂活动序列的另一种五步设计（查辩论验省）
 - [[concepts/ai-restraint-blank-space-framework|AI克制与留白框架]] — "发现 AI 的局限"与"留白"同属把思考权交还学生
 - [[concepts/ai-personalized-learning-profile|AI个性化学习适配——五维自测法]] — 学生自我认知的另一条路径
+- [[moc/regional-ai-edu-map|区域AI教育推进路线图]] — 本页在六份区域样本里承担**课程内容侧**；那页说明它与其他五份（组织/治理/评价/平台/避坑）的分工
 - [[moc/ai-education|AI 教育检索地图]]

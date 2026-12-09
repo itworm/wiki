@@ -244,4 +244,5 @@ AI 天然服务于流畅：不卡顿、不冲突、不留白、每个问题都�
 - [[concepts/wenzhou-smart-campus-3-governance|温州智慧校园三级治理]] — 治理层级视角
 - [[concepts/regional-ai-edu-path|区域AI+教育推进的实践路径与困难]] — 卡点视角；本页是**组织突破**的一个答案
 - [[concepts/ai-era-learning-theory|AI时代呼唤新的学习理论]] — 本页赵华提供反向声音：理论要先分清"学习理论"与"教学理论"
+- ⭐ [[moc/regional-ai-edu-map|区域AI教育推进路线图]] — 本页是六份区域样本中的**组织型**路径；那页给出与海淀/温州/思明/上海/新华视点的横向对比，以及把南京模式压缩成区县规模的路线
 - [[moc/ai-education|AI 教育检索地图]]

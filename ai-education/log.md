@@ -1635,3 +1635,27 @@ lint 连续多轮报 4 页时效内容超 180 天：`ai-education-current-state`
 ### 验证
 - `wiki_lint.py`：245 跨库页面扫描，健康检查通过
 - `wiki_rebuild_index.py`：概念页 96，index 收录 96，**漂移无**；MOC 索引段已重建
+
+---
+
+## [2026-12-09] structure | 新建专题子图 `moc/regional-ai-edu-map.md`
+
+**动因**：区域推进材料散在 6 个 concept 页，向上报方案时需翻六处且易只抄到一份、抄歪（刘老师提出）。
+
+**产出**：`moc/regional-ai-edu-map.md`（15.7KB，八节）
+1. 六份样本一览表（海淀/温州/南京/思明/上海/新华视点，含**证据强度列**）
+2. ⭐⭐ **资源型 vs 组织型**两条路径之辨——海淀依赖禀赋复制性低，南京靠人员配比复制性高
+3. ⭐⭐⭐ **区级方案六模块 → 该引哪一页**的装配表（现状/组织/队伍/课程/评价/平台）
+4. 六个坑（全部带出处）
+5. 区县版压缩路线（3-5 工作坊 × 6-8 人，普通校≥40%、跨校≥70%）
+6. 证据强度总表 + 一条纪律：**六份样本全部无效果数据，引其效果就是造假**
+7. 按需求分派导航（8 种处境 → 先看哪页）
+8. 本页局限 5 条（样本缺西部农村、层级混杂、南京最薄、"压缩路线"是二次加工而非原文）
+
+**接入**：
+- `moc/ai-education.md` 新增手写「## 专题子图」段（在 scope 索引之前，重建脚本会保留）
+- 6 处反向链接：haiding / wenzhou / nanjing / human-ai-collaboration-five-steps / shanghai-ai-literacy-framework / regional-ai-edu-path
+
+**⚠️ 结构性说明**：MOC 的「## scope 索引」段由 `wiki_rebuild_index.py` 从 concepts/ 重建，**不扫描 moc/ 下的子图文件**——所以新增子图必须手工在 MOC 里挂一行，否则无人能找到。此坑记于此。
+
+**验证**：lint 246 页通过；index 96/96 漂移无；MOC 专题子图段重建后仍在
