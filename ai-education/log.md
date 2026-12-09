@@ -1659,3 +1659,8 @@ lint 连续多轮报 4 页时效内容超 180 天：`ai-education-current-state`
 **⚠️ 结构性说明**：MOC 的「## scope 索引」段由 `wiki_rebuild_index.py` 从 concepts/ 重建，**不扫描 moc/ 下的子图文件**——所以新增子图必须手工在 MOC 里挂一行，否则无人能找到。此坑记于此。
 
 **验证**：lint 246 页通过；index 96/96 漂移无；MOC 专题子图段重建后仍在
+
+## [2026-12-09] export | 区域推进子图导出 Word
+- `assets/区域AI教育推进路线图-20261209.docx`（45.7KB，A4 竖版，6 表 66 段，页脚带页码字段）
+- 转换脚本固化为 `~/.hermes/scripts/md2docx.py`，venv `~/.hermes/venvs/docx/`
+- 已 `docx_validate.py` 通过 + 文本抽查无 markdown 残留
