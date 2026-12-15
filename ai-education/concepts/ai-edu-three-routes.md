@@ -1,7 +1,7 @@
 ---
 title: AI教育的三条路径——大厂效率、教培名师与"认知断点"路线
 created: 2026-06-12
-updated: 2026-06-12
+updated: 2026-12-15
 domain: ai-education
 scope: research
 topic: AI教育产业路线分化
@@ -10,9 +10,11 @@ secondary_entries:
   - 洋葱学园的认知断点方法论
   - 大厂 vs 教培 vs 自主学习路径对比
   - 人机复合型教师替代模式
+  - 大厂为什么做不了AIpack
+  - 供给方思维和场域思维的区别
 status: current
 tags: [ai, education, company, case, research]
-sources: [raw/articles/2026-06-12-ai-edu-three-routes.md]
+sources: [raw/articles/2026-06-12-ai-edu-three-routes.md, raw/articles/2026-12-13-liuxin-ai-pill-prescription-aipack.md]
 objects:
   - 字节跳动（豆包爱学）
   - 阿里巴巴（千问）
@@ -35,6 +37,8 @@ objects:
 | **解决的问题** | 流程提效 | 教学提质 | 认知断点与自主学习 |
 | **最大局限** | 难匹配个体认知水平；直接给答案可能剥夺自主思考 | 受限于师生比，名师精力只能覆盖头部学生 | 高制作成本（每节课超10万元），需回答商业可持续命题 |
 | **对教研的启示** | 效率工具有用但要警惕"答案依赖" | 名师经验数字化有价值，但规模化受限 | **最具教育深度的路线**——真正关注学生"怎么学会"而非"怎么教" |
+
+> ⭐ **同一判断的另一种说法（刘欣，2026-12-13）**：大厂的逻辑是「我有最强的模型，**你来用**」（**供给方思维**）；教育的逻辑是「我知道什么时候该用什么，**你来适配**」（**场域思维**）。而 **AIpack**（整合 AI 的学科教学法）是高度情境化、学科特异、教师个人风格嵌进去的——**不规模、不经济**，所以「平台公司做不了，也不愿意做」，只能由懂学科教学法的教师培训/教研机构提供。见 [[concepts/ai-tpack-framework|AI-TPACK框架]] §六。
 
 ## 洋葱学园的"认知断点"方法论
 
