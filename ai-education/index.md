@@ -3,7 +3,7 @@
 > 按类型分类的知识目录。每条一行：wikilink + 一句话摘要。
 > 入口参考：[[moc/ai-education|ai-education 检索地图]]
 > 治理规范：`system/wiki-harness.md`
-> 最后更新：2026-12-15 | 概念页 96 个 | 原始文章 112 篇
+> 最后更新：2026-12-15 | 概念页 96 个 | 原始文章 113 篇
 
 ---
 
@@ -259,3 +259,4 @@
 - [[raw/articles/2026-07-28-sxs-353-ai-paradigm|353 教育 AI 赋能通用范式（PDF 全文）]] — 来自 山西省教科院
 - [[raw/articles/2026-12-15-liuxin-rural-teacher-workshop-discomfort|AI 催促课堂从知识传递走向知识生产｜好课都会让学生有点"难受"——从认知冲突到学习困境的设计]] — 来自 刘欣教学设计
 - [[raw/articles/2026-12-13-liuxin-ai-pill-prescription-aipack|AI 平权就是药不要钱的那天，药方才开始值钱｜教育变革从来都是人驱动技术的一寸一寸进步]] — 来自 刘欣教学设计
+- [[raw/articles/2026-12-10-gugujun-red-blue-vocab-battle|词汇对战html游戏：AI小游戏热闹完了，学生到底练到了什么]] — 来自 谷谷俊 John
