@@ -1,7 +1,7 @@
 ---
 title: AI融合课的克制与留白——教育发生的四瞬间
 created: 2026-07-28
-updated: 2026-07-28
+updated: 2026-12-15
 domain: ai-education
 scope: practice
 topic: AI课堂设计原则
@@ -10,10 +10,13 @@ secondary_entries:
   - 克制与留白三原则
   - 教育发生四瞬间
   - 认知冲突
+  - 必要的费力有没有上限
+  - 困境三条件
 status: current
 tags: [ai, education, restraint, cognitive-conflict, lesson-design, practice]
 sources:
   - raw/articles/2026-07-28-ai-restraint-and-blank-space.md
+  - raw/articles/2026-12-15-liuxin-rural-teacher-workshop-discomfort.md
 objects:
   - 休谟
 ---
@@ -75,6 +78,8 @@ objects:
 
 > ⚠️ 本库已有相关警报：[[concepts/parents-guide-ai-homework-boundary|家长指南]] 记录青少年面对远超自身认知水平的"**巨人版**"大模型，**容易产生挫败感、削弱自信心**。
 > **所以"保留费力"必须有上限判断，否则会滑成"越难越好"。**
+
+> ⭐ **怎么给这个「上限」——本库 2026-12-15 补上了判据**（来自刘欣乡村教师工作坊现场）：[[concepts/four-generation-teacher-training|四代教师培训与 Plus 版]] §10.2 的**困境三条件**——**可解**（在最近发展区内，够不着就是「打击」）／**有台阶**（给结构、范例、中途检查点，但**不给答案**）／**有出口**（求助路径、保底方案、明确终点，否则是「绝境」）。外加一句界线：**设计不适，不施加痛苦**——不适指向**任务**，羞辱指向**人**。本页只说了「要留、要有上限」，那页给的是**上限怎么设、怎么验收**。
 
 #### ⭐ 正面分工清单（库内此前全是否定式，这是肯定式）
 
