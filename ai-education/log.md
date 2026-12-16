@@ -1702,3 +1702,10 @@ lint 连续多轮报 4 页时效内容超 180 天：`ai-education-current-state`
 **回写**：`cases/yong-ai/four-tents-history-game` §3.3 行内补「同类做法的第二个样本」；§八 改称「设计样本 ①」；页首注「§八/§九 为后续追加样本」
 **同步**：author entity 刘欣 26→27（补正 12-13 那次漏改的计数）；index raw +1（112→113）；MOC 近期变化 +1；概念页 96 不变
 
+## [2026-12-15] update | 扩写 `ai-collaboration-competency-framework`（+崔淇 12-13 人民日报「师说」《关注答案，更关注思考》）
+
+**处置**：A（扩写宿主页）。raw 新增 `raw/articles/2026-12-13-cuiqi-answers-vs-thinking.md`（925 字，sha256 校验通过；Firecrawl 抓取失败，改 curl 直取 HTML）。
+**内容**：§4.1 同分现象（交AI vs 讨论同分 →「交出来就行」）｜§4.2 苏格拉底式对话智能体边界｜§4.3 过程评价五看 + 教学三步（与用前/用中/用后对照表）｜§4.4 局限 5 条；§对区域教研意义 +第7条；关联 +2
+**回写**：`teacher-ai-socratic-method` 核心心法后加⚠️边界提示（含链接）
+**同步**：index raw +1（113→114）；MOC 近期变化 +1；概念页 96 不变
+

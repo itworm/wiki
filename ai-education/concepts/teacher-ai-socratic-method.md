@@ -1,7 +1,7 @@
 ---
 title: 苏格拉底式AI交互法：让AI问你问题
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-12-15
 domain: ai-education
 scope: practice
 topic: AI教学交互方法
@@ -13,7 +13,7 @@ secondary_entries:
   - 文科生/非技术教师如何用AI提升效率
 status: current
 tags: [ai, education, practice, case, teacher]
-sources: [raw/articles/2026-02-22-teacher-ai-socratic.md]
+sources: [raw/articles/2026-02-22-teacher-ai-socratic.md, raw/articles/2026-12-13-cuiqi-answers-vs-thinking.md]
 objects:
   - 雯老师的历史番外
   - 张咋啦(Zara)
@@ -34,6 +34,10 @@ objects:
 **不要让AI替代你思考，而是让AI增强你的思考。**
 
 绝大多数人用AI的方式是"问AI要答案"——而更有效的方式是**让AI来提问，你回答**，在回答的过程中自己理清思路。
+
+> ⚠️ **边界提示（2026-12-13 人民日报·崔淇，见 [[concepts/ai-collaboration-competency-framework|学生人机协同能力培养框架]] §4.2）**：
+> 作者做了**苏格拉底式对话智能体**，结果「对**愿意探讨**的学生更有帮助；对**一心取得答案**的学生，**追问的作用仍然有限**」——「只求提交答案，**追问容易成为需要绕过的环节**」。
+> **所以：任务定义（要不要交答案、交什么）先决定追问有没有用**；别把苏格拉底式追问当万能开关。
 
 ---
 
