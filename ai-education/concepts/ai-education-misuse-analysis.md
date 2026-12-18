@@ -1,7 +1,7 @@
 ---
 title: AI教育常见误区分析：十六宗错与三个层次
 created: 2026-06-29
-updated: 2026-07-04
+updated: 2026-12-15
 domain: ai-education
 scope: practice
 topic: AI教育误区与批判性反思
@@ -9,9 +9,10 @@ primary_entry: AI在教育中的常见错误有哪些？
 secondary_entries:
   - 教师使用AI的典型误区清单
   - 刘欣 十六宗错 效率崇拜 替代焦虑
+  - 三多三少是哪三多哪三少
 status: current
 tags: [ai, education, practice, teacher, critique, methodology, reflection]
-sources: [raw/articles/2026-06-29-ai-edu-sixteen-mistakes.md]
+sources: [raw/articles/2026-06-29-ai-edu-sixteen-mistakes.md, raw/articles/2026-12-09-yuhong-ai-teaching-paradigm.md]
 objects:
   - 刘欣（刘欣教学设计）
   - 郑州某中学教师培训
@@ -31,6 +32,8 @@ objects:
 - **起点**：把AI当成了更快的笔（工具层面的误用）
 - **中段**：把判断的权柄也交了出去（专业主体性的丧失）
 - **终点**：教育本身被重新定义了（教育本质的迷失）
+
+> ⭐ **另一句对仗的诊断（2026-12-09《青海日报》余宏）**：**「工具引入多、场景设计少；课堂演示多、学生参与少；效率叙事多、育人讨论少」**——**三多三少**。症结一句话：「把**教学手段的智能化**当成**教学范式的创新**」。与本页第 1 条效率崇拜、第 3 条工具中心论**同义**，好在**三句对仗、可直接当培训开场**。见 [[raw/articles/2026-12-09-yuhong-ai-teaching-paradigm|原文]]。
 
 ---
 

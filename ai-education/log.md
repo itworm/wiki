@@ -1709,3 +1709,11 @@ lint 连续多轮报 4 页时效内容超 180 天：`ai-education-current-state`
 **回写**：`teacher-ai-socratic-method` 核心心法后加⚠️边界提示（含链接）
 **同步**：index raw +1（113→114）；MOC 近期变化 +1；概念页 96 不变
 
+## [2026-12-15] update | 微补两页（+余宏 12-09《青海日报》7 版《应用AI助推课堂教学范式重塑之见》）
+
+**处置**：A（两句版）——评级 C，**不新建页**。
+- `ai-education-misuse-analysis`：内核洞见后加「三多三少」对仗诊断引文块（含出处链接）
+- `evidence-based-teaching-three-stage`：问题链段后加「知识图谱·能力图谱·问题图谱」提法（注明仅一句话、无操作细节）
+- raw：`raw/articles/2026-12-09-yuhong-ai-teaching-paradigm.md`（2048 字，sha256 校验通过）
+- index 114→115；MOC 近期变化 +1；概念页 96 不变
+

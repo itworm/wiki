@@ -1,7 +1,7 @@
 ---
 title: 三阶循证教学——从「凭经验」到「看证据」的完整操作链
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-15
 domain: ai-education
 scope: practice
 topic: 精准教学 / 循证教研 / 学情数据
@@ -16,7 +16,7 @@ secondary_entries:
   - 归因分析和判断对错差在哪里
 status: current
 tags: [ai, education, practice, 精准教学, 循证教研, 学情数据, 分层作业, 小学数学, 数据驱动]
-sources: [raw/articles/2026-11-09-jyb-precise-teaching-three-stage.md]
+sources: [raw/articles/2026-11-09-jyb-precise-teaching-three-stage.md, raw/articles/2026-12-09-yuhong-ai-teaching-paradigm.md]
 objects:
   - 青岛莱芜一路小学（数学教研组）
   - 王妙倩（青岛莱芜一路小学教师，本文作者）
@@ -190,6 +190,8 @@ objects:
 
 **教师的精力去哪了**：
 > 数智工具解放教师大量**机械性的备课批改工作**，教师可把更多精力投入**学情研判、问题链设计、学生个性化辅导**，教学设计也逐步**从经验判断走向证据支撑**。
+
+> 💡 **问题链怎么做出来——外部一个提法（2026-12-09《青海日报》余宏）**：「将**知识图谱、能力图谱与问题图谱**相互衔接」，再围绕具体目标（原文例：网络连通、协议配置、故障排查）设置问题链；并「明确可借助 AI 的环节及必须由学生独立判断的环节」。⚖️ 库里此前只有「知识图谱」「问题链」两词，**「能力图谱」「问题图谱」是这次首次出现**——但原文只一句话，**无操作细节**，仅作提法收。见 [[raw/articles/2026-12-09-yuhong-ai-teaching-paradigm|原文]]。
 
 ---
 

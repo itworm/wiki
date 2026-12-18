@@ -3,7 +3,7 @@
 > 按类型分类的知识目录。每条一行：wikilink + 一句话摘要。
 > 入口参考：[[moc/ai-education|ai-education 检索地图]]
 > 治理规范：`system/wiki-harness.md`
-> 最后更新：2026-12-15 | 概念页 96 个 | 原始文章 114 篇
+> 最后更新：2026-12-15 | 概念页 96 个 | 原始文章 115 篇
 
 ---
 
@@ -261,3 +261,4 @@
 - [[raw/articles/2026-12-13-liuxin-ai-pill-prescription-aipack|AI 平权就是药不要钱的那天，药方才开始值钱｜教育变革从来都是人驱动技术的一寸一寸进步]] — 来自 刘欣教学设计
 - [[raw/articles/2026-12-10-gugujun-red-blue-vocab-battle|词汇对战html游戏：AI小游戏热闹完了，学生到底练到了什么]] — 来自 谷谷俊 John
 - [[raw/articles/2026-12-13-cuiqi-answers-vs-thinking|关注答案，更关注思考（师说）]] — 来自 人民日报 2026-12-13 第05版
+- [[raw/articles/2026-12-09-yuhong-ai-teaching-paradigm|应用AI助推课堂教学范式重塑之见]] — 来自 青海日报 2026-12-09 第07版
