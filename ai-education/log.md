@@ -1717,3 +1717,11 @@ lint 连续多轮报 4 页时效内容超 180 天：`ai-education-current-state`
 - raw：`raw/articles/2026-12-09-yuhong-ai-teaching-paradigm.md`（2048 字，sha256 校验通过）
 - index 114→115；MOC 近期变化 +1；概念页 96 不变
 
+## [2026-12-21] create | 新建概念页 `ai-companion-fadeout`（AI学伴的退场——胡科·蔡辉森 中国教育报 12-08 第04版）
+
+**处置**：A（新建概念页，scope: practice，96→97 概念页）。
+**内容**：核心命题（退场定义／「教育的目的不是让学生一直需要陪伴」）／「减轻负担≠替代学习」+ 两类困难／三层退场边界／机制三条（先独立→再协同→后验证；教师专业判断；评价三问＋协同表现—独立表现互证）／产品五功能／与库内六页分工表／局限 7 条
+**raw**：`raw/articles/2026-12-08-huke-ai-companion-fadeout.md`（3,255 字，sha256 校验通过）
+**回写**：`ai-restraint-blank-space-framework` / `ai-integration-when-to-add` / `ai-lesson-five-activity-chain` 各加关联 + 更新 updated
+**索引**：wiki_rebuild_index 自动追加 index 条目与 raw 行（97 概念 / 116 原始文章）；MOC 近期变化 +1
+
