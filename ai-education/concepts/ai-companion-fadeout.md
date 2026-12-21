@@ -139,4 +139,5 @@ objects:
 - [[concepts/parents-guide-ai-homework-boundary|家长指南：AI作业边界]] — 使用指南引用
 - [[concepts/ai-destroys-zpd-cognitive-analysis|AI破坏最近发展区]] — 必要难度消解的机制
 - [[concepts/four-generation-teacher-training|四代教师培训与 Plus 版]] — 「可清点」与 **学生满意度** 的同一警告
+- ⭐ [[concepts/ai-case-award-rubric|AI教学案例评选怎么评]] — 德英乐 29 案例评选里的**答辩两问**之一「**学生依赖 AI 怎么办**」正落本页（另一问「AI 生成内容怎么把关」→ content-verification）
 - [[moc/ai-education|AI 教育检索地图]]

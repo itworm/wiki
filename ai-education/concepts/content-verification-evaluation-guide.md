@@ -1,7 +1,7 @@
 ---
 title: 内容甄别与评估——把国家指标 7 变成可观测行为与区级评价参考
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-21
 domain: ai-education
 scope: practice
 topic: 课堂设计与评价
@@ -325,6 +325,7 @@ objects:
 - [[concepts/pbl-tech-integration-evaluation|信息技术融合下的项目化学习评价]] — 那页"证据先行、判断在后"的反馈机制，本页第七节三级量规是它在**单点素养**上的最小实现
 - [[cases/yong-ai/four-tents-history-game|《四帐记》——一节历史课做成能「走进去」的游戏]] — ⭐ **本页"埋错"设计的现成范例**：那案例十六条干扰项每条都写清"为什么不支撑"，考的正是"分清"而不是"找对"——**与本节第八节"正确内容陷阱题"是同一设计思路的两个方向**
 - [[concepts/differentiated-homework-design|分层不分人——定锚·搭梯·开菜单·留活口]] — ⚠️ **同一条伦理**：那页"数据用于设计台阶，不用于指派台阶"；本页"警示等级不打分、不进学生档案"——**都是防止评价工具变成标签工具**
+- ⭐ [[concepts/ai-case-award-rubric|AI教学案例评选怎么评]] — 德英乐 29 案例评选的**答辩两问**之一「**AI 生成的内容怎么把关**」正落本页（另一问「学生依赖 AI 怎么办」→ ai-companion-fadeout）
 - [[moc/ai-education|AI 教育检索地图]]
 
 ---

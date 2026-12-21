@@ -3,7 +3,7 @@
 > 按类型分类的知识目录。每条一行：wikilink + 一句话摘要。
 > 入口参考：[[moc/ai-education|ai-education 检索地图]]
 > 治理规范：`system/wiki-harness.md`
-> 最后更新：2026-12-21 | 概念页 97 个 | 原始文章 116 篇
+> 最后更新：2026-12-21 | 概念页 98 个 | 原始文章 117 篇
 
 ---
 
@@ -55,7 +55,7 @@
 - [[concepts/high-level-shift-education|高位转移——AI教育问题升维框架]] — AI消除低层瓶颈后，问题被抬升到质量/人性/哲学高度（scope: research）
 - [[concepts/intelligent-education-forum-2026|第八届智能教育论坛——AI进课堂的变化与隐忧]] — AI进课堂带来哪些变化？学界有哪些隐忧？（scope: research）
 
-### practice — 课堂实践、教学案例（58 个）
+### practice — 课堂实践、教学案例（59 个）
 
 - [[concepts/333-evaluation-framework|"333" 教研评课框架]] — 3个优点+3个缺点+3条建议的结构化评课方法，先说好再说不好，每条建议可操作（scope: practice）
 - [[concepts/human-ai-collaboration-five-steps|"人机协同五步法"——厦门思明区AI通识教育的区域框架]] — 人机协同五步法是什么？学生怎么和AI协作完成任务？（scope: practice）
@@ -115,6 +115,7 @@
 - [[concepts/content-verification-evaluation-guide|内容甄别与评估——把国家指标 7 变成可观测行为与区级评价参考]] — 指标7拆成四个可观测动作（定位/核对/修正/说明依据）+ 七学科查验点 + 三个任务模板 + 三级量规 + 四种假甄别的揭穿方法（scope: practice）
 - [[concepts/sxs-353-ai-empowerment-paradigm|353 教育 AI 赋能通用范式——省级教研机构的通用框架长什么样]] — 省级教研机构的通用框架：3 模式（协同/辅助/启思）+ 5 维度 + 3 原则；含必要性问句的三条时间线（scope: practice）
 - [[concepts/ai-companion-fadeout|AI学伴的退场——三层边界、先独立后协同、评价三问]] — AI学伴什么时候该退场？退到哪一步、怎么算退到位了？（scope: practice）
+- [[concepts/ai-case-award-rubric|AI教学案例评选怎么评——四环节标尺、答辩两问、六个课堂切片]] — AI教学案例评选怎么评？评审该看哪四个环节、答辩该问什么？（scope: practice）
 
 ### product — 产品、公司、平台（3 个）
 
@@ -264,3 +265,4 @@
 - [[raw/articles/2026-12-13-cuiqi-answers-vs-thinking|关注答案，更关注思考（师说）]] — 来自 人民日报 2026-12-13 第05版
 - [[raw/articles/2026-12-09-yuhong-ai-teaching-paradigm|应用AI助推课堂教学范式重塑之见]] — 来自 青海日报 2026-12-09 第07版
 - [[raw/articles/2026-12-08-huke-ai-companion-fadeout|使用AI学伴，贵在进退有度]] — 来自 中国教育报 2026-12-08 第04版
+- [[raw/articles/2026-11-16-dtd-29-cases-ai-classroom|29个案例、8所校园：AI进课堂，到底帮上了什么忙？]] — 来自 德英乐教育官网 2026-11-16

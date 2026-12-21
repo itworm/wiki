@@ -1,7 +1,7 @@
 ---
 title: 学生人机协同能力培养框架——问题意识·提问能力·真实问题
 created: 2026-09-22
-updated: 2026-12-15
+updated: 2026-12-21
 domain: ai-education
 scope: practice
 topic: 学生AI素养培养
@@ -264,4 +264,5 @@ objects:
 - [[cases/yong-ai/chicken-rabbit-ai|AI作为思维催化剂的鸡兔同笼课]] — 同版面文章，是"用中设冲突"与分层提问的课堂实证
 - [[concepts/ai-edu-three-routes|AI教育的三条路径]] — 本文属"赋能而非替代"路线的学生能力侧
 - ⭐⭐ [[concepts/content-verification-evaluation-guide|内容甄别与评估——把国家指标 7 变成可观测行为]] — ⭐⭐ **方法层配评价层**：本页「辩证提问」给的四维（**查来源/核事实/辨逻辑/看立场**）是"教会学生怎么查"，那页给的是"**怎么看出他真的会查**"（四个可观测动作 + 三级量规 + 四种假甄别的揭穿方法）。**两页必须配对用——只有方法没有评价，培训完就散了**
+- ⭐ [[concepts/ai-case-award-rubric|AI教学案例评选怎么评]] — 德英乐 29 案例评选里地理任老师的「**三个不同大模型 + 要素对照卡找茬**」是本页 §一②「找碴儿」任务的**课堂操作版**（学生发现：AI 说山里有矿产，但矿产是地质成因不是地形造就）
 - [[moc/ai-education|AI 教育检索地图]]

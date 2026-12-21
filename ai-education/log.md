@@ -1725,3 +1725,11 @@ lint 连续多轮报 4 页时效内容超 180 天：`ai-education-current-state`
 **回写**：`ai-restraint-blank-space-framework` / `ai-integration-when-to-add` / `ai-lesson-five-activity-chain` 各加关联 + 更新 updated
 **索引**：wiki_rebuild_index 自动追加 index 条目与 raw 行（97 概念 / 116 原始文章）；MOC 近期变化 +1
 
+## [2026-12-21] create | 新建概念页 `ai-case-award-rubric`（AI教学案例评选怎么评——德英乐 29 案例，11-16）
+
+**处置**：A（新建概念页，practice，97→98 概念页）。
+**内容**：活动规模表 ／ 四环节标尺＋教学评研＋三动作不变形 ／ 答辩两问 ／ 六个课堂切片速查表 ／ 「AI 诊断、学生核对」 ／ 组织资产沉淀（三级课题） ／ 与库内 8 页分工 ／ 局限 8 条
+**raw**：`raw/articles/2026-11-16-dtd-29-cases-ai-classroom.md`（约 4,200 字，sha256 校验通过）
+**回写**：`ai-companion-fadeout`（答辩两问之一）／`content-verification-evaluation-guide`（另一问）／`ai-collaboration-competency-framework`（三模型找茬=找碴儿操作版）
+**索引**：wiki_rebuild_index 追加 index 条目与 raw 行（98 概念 / 117 原始文章）；MOC 近期变化 +1
+
