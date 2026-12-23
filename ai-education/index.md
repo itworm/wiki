@@ -3,7 +3,7 @@
 > 按类型分类的知识目录。每条一行：wikilink + 一句话摘要。
 > 入口参考：[[moc/ai-education|ai-education 检索地图]]
 > 治理规范：`system/wiki-harness.md`
-> 最后更新：2026-12-21 | 概念页 98 个 | 原始文章 117 篇
+> 最后更新：2026-12-23 | 概念页 98 个 | 原始文章 118 篇
 
 ---
 
@@ -266,3 +266,4 @@
 - [[raw/articles/2026-12-09-yuhong-ai-teaching-paradigm|应用AI助推课堂教学范式重塑之见]] — 来自 青海日报 2026-12-09 第07版
 - [[raw/articles/2026-12-08-huke-ai-companion-fadeout|使用AI学伴，贵在进退有度]] — 来自 中国教育报 2026-12-08 第04版
 - [[raw/articles/2026-11-16-dtd-29-cases-ai-classroom|29个案例、8所校园：AI进课堂，到底帮上了什么忙？]] — 来自 德英乐教育官网 2026-11-16
+- [[raw/articles/2026-11-17-sichuan-online-ai-grading-four-schools|AI赋能作业试卷批改 四川多校探索精准因材施教]] — 来自 四川在线 2026-11-17

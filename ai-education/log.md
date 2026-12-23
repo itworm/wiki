@@ -1733,3 +1733,11 @@ lint 连续多轮报 4 页时效内容超 180 天：`ai-education-current-state`
 **回写**：`ai-companion-fadeout`（答辩两问之一）／`content-verification-evaluation-guide`（另一问）／`ai-collaboration-competency-framework`（三模型找茬=找碴儿操作版）
 **索引**：wiki_rebuild_index 追加 index 条目与 raw 行（98 概念 / 117 原始文章）；MOC 近期变化 +1
 
+## [2026-12-23] update | 扩写 `evidence-based-teaching-three-stage` 增 §十（批改之后：四川四校四种接法，四川在线 11-17）
+
+**处置**：A（扩写宿主页，不新建）。
+**内容**：四校四种切入口表（崇庆压时间 / 七中育才调结构 / 都江堰控题量 / 万达摆链条）＋ 三落点（共性→集中讲评｜个人→面批订正｜数据→下周练习与补偿检测）＋ 两把量（70/30；一页A4 10–12题）＋ 分工原则（机器过标准化，老师留判断；机器改完仍要复核主观题与作文立意）＋ 政策锚
+**raw**：`raw/articles/2026-11-17-sichuan-online-ai-grading-four-schools.md`（约 1,250 字，记者江芸涵，sha256 校验通过）
+**备注**：用户给的是 TAIWE/堂测 tangest.com 11-30 的 888 字改写稿 → 按评估结论改用四川在线原文；改写稿删节并夹带自家产品一句，不入库
+**索引**：index raw 117→118；MOC 近期变化 +1
+
